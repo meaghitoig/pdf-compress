@@ -479,9 +479,9 @@
 
   <div class="header">
     <div class="header-title-wrap">
-      <h1>Local PDF Compress &amp; Optimize</h1>
+      <h1>PDF Compress &amp; Optimize</h1>
     </div>
-    <span class="badge">Pemprosesan terjadi di (sisi browser) perangkat anda</span>
+    <span class="badge">Pemprosesan ini terjadi di sisi browser lokal perangkat anda.</span>
   </div>
 
   <div class="workspace">
@@ -892,7 +892,7 @@
         document.getElementById('btnViewResult').disabled = false;
         switchView('result');
 
-        status.innerHTML = '✅ <b>Selesai!</b> Kamu bisa membandingkan tab <b>Asli</b> dan <b>Hasil</b> di sebelah kanan.';
+        status.innerHTML = '<b>Selesai!</b> Kamu bisa membandingkan tab <b>Asli</b> dan <b>Hasil</b> di sebelah kanan.';
       } catch (err) {
         console.error(err);
         status.innerHTML = `<span style="color:var(--danger)">Terjadi kesalahan: ${escapeHtml(err.message)}</span>`;
